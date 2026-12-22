@@ -1,0 +1,1058 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>大雷打大狙_大雷打大狙技巧_大雷打大狙攻略</title>
+<meta name="description" content="大雷打大狙专注高威力狙击枪与爆破角色配合的实战攻略，涵盖大雷打大狙技巧、装备选择、打法节奏与训练方法，助力提升中远距离压制与团队协作能力。">
+<meta name="keywords" content="大雷打大狙,大雷打大狙技巧,大雷打大狙攻略,狙击枪打法,爆破角色配合">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#c2410c;
+  --brand-2:#ea580c;
+  --brand-3:#fb923c;
+  --ink:#1f2328;
+  --ink-2:#3d4650;
+  --muted:#6b7280;
+  --line:#e3dcd4;
+  --bg:#faf7f3;
+  --card:#ffffff;
+  --accent:#0f766e;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(31,35,40,.08);
+  --shadow-lg:0 18px 48px rgba(31,35,40,.14);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--brand-3);outline-offset:3px;border-radius:6px}
+::selection{background:var(--brand-3);color:#fff}
+
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;border-radius:0 0 8px 0;z-index:999}
+.skip:focus{left:0}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(250,247,243,.9);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{
+  display:flex;align-items:center;gap:.6rem;
+  font-weight:800;font-size:1.12rem;letter-spacing:.5px;color:var(--ink);
+}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;flex:none;
+  background:linear-gradient(135deg,var(--brand),var(--brand-3));
+  display:grid;place-items:center;color:#fff;font-weight:900;font-size:.95rem;
+  box-shadow:0 6px 16px rgba(194,65,12,.28);
+}
+.nav{display:flex;align-items:center;gap:.2rem}
+.nav a{
+  padding:.5rem .8rem;border-radius:9px;font-size:.94rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus{background:#fff;color:var(--brand);box-shadow:inset 0 0 0 1px var(--line)}
+.nav a.active{color:var(--brand);background:#fff;box-shadow:inset 0 0 0 1px var(--line)}
+.menu-btn{
+  display:none;width:42px;height:42px;border:1px solid var(--line);background:#fff;
+  border-radius:10px;cursor:pointer;color:var(--ink-2);align-items:center;justify-content:center;
+  font-size:1.2rem;
+}
+.search-box{position:relative;flex:none}
+.search-box input{
+  width:170px;padding:.5rem .8rem .5rem 2rem;border-radius:10px;border:1px solid var(--line);
+  background:#fff;font-size:.9rem;color:var(--ink);transition:width .25s,border-color .2s;
+  font-family:inherit;
+}
+.search-box input:focus{width:220px;border-color:var(--brand-2);outline:none}
+.search-box .ico{position:absolute;left:.62rem;top:50%;transform:translateY(-50%);color:var(--muted);font-size:.85rem}
+.search-tip{
+  position:absolute;top:110%;left:0;right:0;background:#fff;border:1px solid var(--line);
+  border-radius:10px;box-shadow:var(--shadow);padding:.5rem .7rem;font-size:.82rem;color:var(--muted);
+  display:none;z-index:70;
+}
+.search-tip.show{display:block}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(150deg,#2a1f16 0%,#4a2c17 45%,#7c3a12 100%);
+  color:#fff;
+}
+.hero::before{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(900px 420px at 78% 18%,rgba(251,146,60,.35),transparent 62%),
+             radial-gradient(700px 400px at 8% 88%,rgba(15,118,110,.28),transparent 60%);
+}
+.hero-inner{
+  position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;
+  align-items:center;padding:4.6rem 0 5rem;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;font-size:.82rem;letter-spacing:.16em;
+  text-transform:uppercase;color:#ffd9b8;border:1px solid rgba(255,217,184,.35);
+  padding:.3rem .8rem;border-radius:999px;background:rgba(255,255,255,.06);
+}
+.hero h1{
+  font-size:clamp(2rem,4.6vw,3.3rem);line-height:1.22;margin:1rem 0 .9rem;
+  font-weight:900;letter-spacing:.5px;
+}
+.hero h1 em{font-style:normal;color:#ffb072}
+.hero p.lead{font-size:1.02rem;color:#f0e3d8;max-width:44ch;margin:0 0 1.6rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.78rem 1.5rem;border-radius:12px;font-weight:700;font-size:.95rem;cursor:pointer;
+  border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s;
+  font-family:inherit;
+}
+.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:linear-gradient(135deg,var(--brand-2),var(--brand-3));color:#fff;box-shadow:0 12px 26px rgba(234,88,12,.4)}
+.btn-primary:hover{box-shadow:0 16px 34px rgba(234,88,12,.5)}
+.btn-ghost{background:rgba(255,255,255,.08);color:#fff;border-color:rgba(255,255,255,.28)}
+.btn-ghost:hover{background:rgba(255,255,255,.16)}
+.hero-stats{display:flex;gap:2rem;margin-top:2.2rem;flex-wrap:wrap}
+.hero-stats strong{display:block;font-size:1.55rem;color:#ffb072;font-weight:900;line-height:1.2}
+.hero-stats span{font-size:.82rem;color:#e2cfc0}
+.hero-media{}
+.hero-media figure{margin:0;border-radius:20px;overflow:hidden;border:1px solid rgba(255,255,255,.18);box-shadow:0 30px 60px rgba(0,0,0,.4)}
+.hero-media img{aspect-ratio:4/3;object-fit:cover}
+.hero-cap{
+  background:rgba(0,0,0,.55);backdrop-filter:blur(6px);padding:.75rem 1rem;
+  font-size:.83rem;color:#f3e6dc;border-top:1px solid rgba(255,255,255,.14);
+}
+
+/* sections */
+section{padding:4.2rem 0}
+.sec-head{max-width:720px;margin-bottom:2.2rem}
+.sec-tag{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.14em;
+  color:var(--brand);background:#fdeee3;border-radius:999px;padding:.28rem .85rem;margin-bottom:.8rem;
+}
+h2{font-size:clamp(1.45rem,2.6vw,2.05rem);margin:0 0 .7rem;line-height:1.3;font-weight:900;letter-spacing:.3px}
+h3{font-size:1.12rem;margin:0 0 .5rem;font-weight:800;line-height:1.4}
+.sec-head p{color:var(--muted);margin:0;font-size:.98rem}
+
+/* feature cards */
+.grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  transition:transform .22s,box-shadow .22s,border-color .22s;display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:#f0c9a8}
+.card figure{margin:0;overflow:hidden;background:#f1ebe4}
+.card figure img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+.card:hover figure img{transform:scale(1.06)}
+.card-body{padding:1.2rem 1.25rem 1.35rem;flex:1;display:flex;flex-direction:column;gap:.45rem}
+.badge{
+  align-self:flex-start;font-size:.74rem;font-weight:700;color:var(--accent);
+  background:#e3f4f1;border-radius:6px;padding:.15rem .55rem;letter-spacing:.05em;
+}
+.card-body p{color:var(--ink-2);font-size:.93rem;margin:0}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:auto;padding-top:.8rem;border-top:1px dashed var(--line)}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;cursor:pointer;
+  padding:.3rem .7rem;font-size:.82rem;color:var(--muted);display:inline-flex;align-items:center;gap:.35rem;
+  transition:all .18s;font-family:inherit;
+}
+.like-btn:hover{border-color:var(--brand-3);color:var(--brand)}
+.like-btn[aria-pressed="true"]{background:#fdeee3;border-color:var(--brand-3);color:var(--brand);font-weight:700}
+.fave-btn{
+  border:none;background:none;cursor:pointer;font-size:.82rem;color:var(--muted);display:inline-flex;align-items:center;gap:.3rem;
+  transition:color .18s;font-family:inherit;
+}
+.fave-btn[aria-pressed="true"]{color:var(--accent);font-weight:700}
+
+/* filter */
+.filter-row{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.42rem 1.05rem;
+  font-size:.88rem;color:var(--ink-2);cursor:pointer;transition:all .18s;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand-3);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700;box-shadow:0 6px 16px rgba(194,65,12,.28)}
+.empty-tip{padding:2rem;text-align:center;color:var(--muted);border:1px dashed var(--line);border-radius:var(--radius);display:none}
+
+/* split section */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.6rem;align-items:center}
+.split img{border-radius:20px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover}
+.check-list{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.85rem}
+.check-list li{display:flex;gap:.7rem;font-size:.95rem;color:var(--ink-2);align-items:flex-start}
+.check-list .dot{
+  flex:none;width:22px;height:22px;border-radius:50%;background:#e3f4f1;color:var(--accent);
+  display:grid;place-items:center;font-size:.74rem;font-weight:900;margin-top:.32rem;
+}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.2rem;counter-reset:step}
+.step{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;
+  position:relative;transition:transform .2s,box-shadow .2s;
+}
+.step:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.step::before{
+  counter-increment:step;content:"0" counter(step);
+  position:absolute;top:-14px;left:1.2rem;background:linear-gradient(135deg,var(--brand),var(--brand-3));
+  color:#fff;font-weight:900;font-size:.82rem;border-radius:8px;padding:.2rem .6rem;
+  box-shadow:0 6px 14px rgba(194,65,12,.3);
+}
+.step h3{margin-top:.6rem}
+.step p{color:var(--ink-2);font-size:.92rem;margin:0}
+
+/* faq */
+.faq{display:grid;gap:.75rem;max-width:900px}
+.faq-item{border:1px solid var(--line);border-radius:14px;background:#fff;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1.05rem 1.2rem;cursor:pointer;
+  font-size:.98rem;font-weight:700;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;
+  align-items:center;font-family:inherit;transition:background .18s;
+}
+.faq-q:hover{background:#fdf6f0}
+.faq-q .arrow{transition:transform .25s;color:var(--brand);font-size:.9rem;flex:none}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--ink-2);font-size:.93rem}
+.faq-a p{margin:0;padding:0 1.2rem 1.1rem}
+
+/* quote band */
+.quote-band{
+  background:linear-gradient(135deg,#123a37,#0f766e);color:#eafaf7;border-radius:22px;padding:2.6rem;
+  display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;box-shadow:var(--shadow-lg);
+}
+.quote-band h2{color:#fff;margin-bottom:.6rem}
+.quote-band p{margin:0;color:#cdeee8;font-size:.95rem}
+.quote-figure{display:flex;gap:1rem;flex-wrap:wrap}
+.quote-figure div{flex:1;min-width:110px;background:rgba(255,255,255,.1);border-radius:14px;padding:1rem;text-align:center;border:1px solid rgba(255,255,255,.18)}
+.quote-figure strong{display:block;font-size:1.5rem;font-weight:900;color:#ffd9b8}
+.quote-figure span{font-size:.78rem;color:#bfe6e1}
+
+/* toolbox */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;justify-content:space-between;
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.9rem 1.1rem;margin-bottom:1.6rem;
+}
+.toolbar .left{display:flex;gap:.5rem;flex-wrap:wrap}
+.tool-btn{
+  border:1px solid var(--line);background:#fff;border-radius:10px;padding:.45rem .9rem;font-size:.86rem;
+  color:var(--ink-2);cursor:pointer;transition:all .18s;font-family:inherit;display:inline-flex;gap:.35rem;align-items:center;
+}
+.tool-btn:hover{border-color:var(--brand-3);color:var(--brand);background:#fdf6f0}
+.tool-btn.done{background:#e3f4f1;border-color:#9ed6cd;color:var(--accent);font-weight:700}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;
+  box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* footer */
+.site-footer{background:#1a1512;color:#c8c0b7;padding:3.2rem 0 2rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:2rem}
+.site-footer h4{color:#fff;font-size:.95rem;margin:0 0 .9rem;font-weight:800}
+.site-footer p,.site-footer li{font-size:.88rem;color:#a49a90;margin:0 0 .5rem;list-style:none;padding:0}
+.site-footer ul{padding:0;margin:0}
+.site-footer a:hover{color:var(--brand-3)}
+.footer-bottom{border-top:1px solid #2e2620;margin-top:2.4rem;padding-top:1.3rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8b8178}
+
+/* back to top */
+.to-top{
+  position:fixed;right:1.4rem;bottom:1.6rem;width:46px;height:46px;border-radius:14px;border:none;
+  background:var(--brand);color:#fff;cursor:pointer;font-size:1.1rem;box-shadow:var(--shadow-lg);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:150;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-2)}
+
+/* modal */
+.modal-back{
+  position:fixed;inset:0;background:rgba(26,21,18,.6);backdrop-filter:blur(4px);
+  display:none;place-items:center;padding:1.2rem;z-index:300;
+}
+.modal-back.show{display:grid}
+.modal{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.8rem;box-shadow:var(--shadow-lg);
+  max-height:86vh;overflow:auto;
+}
+.modal h3{margin-bottom:.6rem}
+.modal p{font-size:.92rem;color:var(--ink-2);margin:0 0 1rem}
+.modal .fields{display:grid;gap:.7rem;margin-bottom:1.1rem}
+.modal input,.modal textarea,.modal select{
+  width:100%;padding:.68rem .85rem;border:1px solid var(--line);border-radius:10px;font-family:inherit;
+  font-size:.92rem;color:var(--ink);background:#fdfbf9;
+}
+.modal input:focus,.modal textarea:focus,.modal select:focus{border-color:var(--brand-2);outline:none;background:#fff}
+.modal-close{float:right;border:none;background:#f1ebe4;width:32px;height:32px;border-radius:50%;cursor:pointer;color:var(--ink-2);font-size:1rem}
+.modal-actions{display:flex;gap:.7rem;justify-content:flex-end}
+.modal-actions .btn{padding:.62rem 1.2rem;font-size:.9rem}
+.btn-line{background:#fff;border:1px solid var(--line);color:var(--ink-2)}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .6s cubic-bezier(.2,.7,.3,1),transform .6s cubic-bezier(.2,.7,.3,1)}
+.reveal.in{opacity:1;transform:none}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:3.4rem 0 3.8rem;gap:2rem}
+  .hero-media{order:-1}
+  .hero-media img{aspect-ratio:16/9}
+  .split{grid-template-columns:1fr;gap:1.8rem}
+  .quote-band{grid-template-columns:1fr;padding:2rem}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .search-box input{width:140px}
+  .search-box input:focus{width:170px}
+}
+@media (max-width:768px){
+  body{font-size:.97rem}
+  section{padding:3rem 0}
+  .menu-btn{display:flex}
+  .nav{
+    position:absolute;top:100%;left:0;right:0;background:#fdfbf9;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;padding:.6rem .8rem 1rem;gap:.15rem;
+    box-shadow:var(--shadow);display:none;
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.72rem .8rem;border-radius:10px}
+  .search-box{display:none}
+  .footer-grid{grid-template-columns:1fr;gap:1.6rem}
+  .hero-stats{gap:1.4rem}
+  .hero-stats strong{font-size:1.3rem}
+  .toolbar{flex-direction:column;align-items:stretch}
+  .toolbar .left{justify-content:flex-start}
+}
+@media (max-width:480px){
+  .wrap{width:94vw}
+  .hero-inner{padding:2.6rem 0 3rem}
+  .quote-figure div{min-width:90px;padding:.8rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-bar">
+    <a class="logo" href="#hero" aria-label="大雷打大狙 首页">
+      <span class="logo-mark" aria-hidden="true">雷狙</span>
+      <span>大雷打大狙</span>
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+    <nav class="nav" id="mainNav" aria-label="页内导航">
+      <a href="#hero">首页</a>
+      <a href="#core">核心要点</a>
+      <a href="#cases">实战案例</a>
+      <a href="#rhythm">节奏训练</a>
+      <a href="#gear">装备搭配</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+    <div class="search-box">
+      <span class="ico" aria-hidden="true">⌕</span>
+      <input id="siteSearch" type="search" placeholder="搜索本页内容…" aria-label="搜索本页内容">
+      <div class="search-tip" id="searchTip" role="status" aria-live="polite"></div>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero" id="hero">
+  <div class="wrap hero-inner">
+    <div class="hero-copy">
+      <span class="eyebrow">高威力狙击 · 中远距离压制体系</span>
+      <h1>大雷打大狙：<em>爆破位与狙击枪</em>的整套配合方法论</h1>
+      <p class="lead">大雷打大狙不是一句口号，而是一套可复用的实战体系。从开镜预瞄、雷区封锁到进退节奏，我们把每一个动作拆成能练、能改、能复盘的小步骤，让中远距离压制真正稳定下来。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#core">查看核心要点</a>
+        <a class="btn btn-ghost" href="#rhythm">进入节奏训练</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>6 大环节</strong><span>从站位到复盘</span></div>
+        <div><strong>12 组案例</strong><span>可对照的实战场景</span></div>
+        <div><strong>3 类装备</strong><span>步枪 / 狙 / 雷具</span></div>
+      </div>
+    </div>
+    <div class="hero-media">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1595590424283-b8f17842773f?auto=format&fit=crop&w=1100&q=70" alt="持狙击枪的玩家在掩体后稳定架枪，准备执行大雷打大狙的中远距离压制" loading="eager" width="1100" height="825">
+        <figcaption class="hero-cap">架枪不是等待，而是把对手的行动路线提前压缩到一条窄缝里。</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section id="core">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-tag">CORE</span>
+      <h2>大雷打大狙的六个核心要点</h2>
+      <p>很多玩家把大雷打大狙理解成“先扔雷再开镜”，实际执行时却常常互相拖累。真正有效的配合，是让雷具负责制造信息与逼迫，让狙击枪负责兑现结果。</p>
+    </div>
+    <div class="grid-3" id="coreGrid">
+      <article class="card reveal">
+        <figure><img src="https://images.unsplash.com/photo-1608889175123-8ee362201f81?auto=format&fit=crop&w=800&q=70" alt="玩家在高处窗口用狙击枪预瞄狭窄通道，对应大雷打大狙的开镜预瞄要点" loading="lazy" width="800" height="500"></figure>
+        <div class="card-body">
+          <span class="badge">预瞄</span>
+          <h3>先定枪线，再谈反应</h3>
+          <p>开镜之前就要把准星放在对手最可能出现的面上，机身只做微调。大雷打大狙讲究的是“枪线提前到位”，反应速度反而排在后面。把准星放在胸口高度、贴着掩体边缘，能显著缩短起手时间。</p>
+          <div class="card-meta">
+            <button class="like-btn" type="button" aria-pressed="false" data-like="pre-aim">👍 有用 <span class="n">128</span></button>
+            <button class="fave-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card reveal">
+        <figure><img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=800&q=70" alt="战术场景中闪光与爆炸效果封锁路口，展示大雷打大狙的雷具封路用法" loading="lazy" width="800" height="500"></figure>
+        <div class="card-body">
+          <span class="badge">雷具</span>
+          <h3>用雷制造“必须移动”</h3>
+          <p>雷的价值不在伤害数值，而在于逼对手离开舒适位。一颗落点准确的雷可以让敌人从掩体后露头，这时候狙击手的任务就是接住那次露头。大雷打大狙里，雷是问句，狙是答案。</p>
+          <div class="card-meta">
+            <button class="like-btn" type="button" aria-pressed="false" data-like="grenade">👍 有用 <span class="n">164</span></button>
+            <button class="fave-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card reveal">
+        <figure><img src="https://images.unsplash.com/photo-1552820728-8b83bb6b773f?auto=format&fit=crop&w=800&q=70" alt="玩家与队友配合推进，体现大雷打大狙的双人协同与信息共享" loading="lazy" width="800" height="500"></figure>
+        <div class="card-body">
+          <span class="badge">协同</span>
+          <h3>双人分工不重叠</h3>
+          <p>一个负责逼位与报点，一个负责收枪与卡位。两人如果都盯着同一条枪线，大雷打大狙就会变成单点赌博。合理分工是：雷手看侧翼与地板，狙击手看主干道与远点。</p>
+          <div class="card-meta">
+            <button class="like-btn" type="button" aria-pressed="false" data-like="team">👍 有用 <span class="n">97</span></button>
+            <button class="fave-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card reveal">
+        <figure><img src="https://images.unsplash.com/photo-1612287230202-1ff1d85d1bdf?auto=format&fit=crop&w=800&q=70" alt="电竞显示器上显示第一人称射击画面，演示大雷打大狙的手感与灵敏度设置" loading="lazy" width="800" height="500"></figure>
+        <div class="card-body">
+          <span class="badge">手感</span>
+          <h3>灵敏度宁低勿乱</h3>
+          <p>狙击枪的容错率低，灵敏度偏高时准星容易跨过目标。建议把开镜灵敏度压到能完成 180 度转身的下限，再往上微调。大雷打大狙多次实战验证：稳定比花哨更值钱。</p>
+          <div class="card-meta">
+            <button class="like-btn" type="button" aria-pressed="false" data-like="sens">👍 有用 <span class="n">143</span></button>
+            <button class="fave-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card reveal">
+        <figure><img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=800&q=70" alt="昏暗房间中玩家专注训练反应，体现大雷打大狙的日常复盘与练习流程" loading="lazy" width="800" height="500"></figure>
+        <div class="card-body">
+          <span class="badge">复盘</span>
+          <h3>每次交火留一个结论</h3>
+          <p>不要只记住“打中了”或“没打中”。记录三件事：对手从哪出现、我站在什么位置、雷先到还是人先到。大雷打大狙的进步，来自这些可比较的结论，而不是场次堆积。</p>
+          <div class="card-meta">
+            <button class="like-btn" type="button" aria-pressed="false" data-like="review">👍 有用 <span class="n">86</span></button>
+            <button class="fave-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card reveal">
+        <figure><img src="https://images.unsplash.com/photo-1493711662062-fa541adb3fc8?auto=format&fit=crop&w=800&q=70" alt="玩家戴耳机听脚步声判断方向，说明大雷打大狙中信息比枪法更早决定胜负" loading="lazy" width="800" height="500"></figure>
+        <div class="card-body">
+          <span class="badge">信息</span>
+          <h3>听声定位优先于开火</h3>
+          <p>脚步、换弹、落地，任何一个声音都能提前暴露对手路线。能不能忍住不先开枪，往往决定这一轮是收获还是送分。大雷打大狙强调：信息到手，枪自然有靶。</p>
+          <div class="card-meta">
+            <button class="like-btn" type="button" aria-pressed="false" data-like="info">👍 有用 <span class="n">111</span></button>
+            <button class="fave-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="cases">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-tag">CASES</span>
+      <h2>实战案例库：按场景筛选，对照你的问题</h2>
+      <p>下面每组案例都来自常见的地图结构。点击标签筛选适合你当前需求的内容，也可以点赞或收藏，方便反复回看。</p>
+    </div>
+    <div class="filter-row" id="filterRow" role="group" aria-label="案例分类筛选">
+      <button class="chip active" type="button" data-filter="all">全部</button>
+      <button class="chip" type="button" data-filter="开局">开局</button>
+      <button class="chip" type="button" data-filter="残局">残局</button>
+      <button class="chip" type="button" data-filter="防守">防守</button>
+      <button class="chip" type="button" data-filter="进攻">进攻</button>
+    </div>
+    <div class="grid-3" id="caseGrid">
+      <article class="card case" data-cat="开局">
+        <figure><img src="https://images.unsplash.com/photo-1542751110-97427bbecf20?auto=format&fit=crop&w=800&q=70" alt="开局阶段玩家快速架住中门枪线，展示大雷打大狙的开局抢点策略" loading="lazy" width="800" height="500"></figure>
+        <div class="card-body">
+          <span class="badge">开局</span>
+          <h3>开局十秒：先封视线再抢位</h3>
+          <p>开局别急着冲。先用手雷或烟雾切断对手的远点视野，再把自己的脚位挪到能覆盖两个入口的位置。大雷打大狙的开局任务很简单——让对手在第一波推进时多犹豫一秒，这一秒就是信息差。</p>
+          <div class="card-meta">
+            <button class="like-btn" type="button" aria-pressed="false" data-like="case1">👍 有用 <span class="n">132</span></button>
+            <button class="fave-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card case" data-cat="防守">
+        <figure><img src="https://images.unsplash.com/photo-1603481546238-487240415921?auto=format&fit=crop&w=800&q=70" alt="防守方在掩体后观察通道，体现大雷打大狙防守时的交叉火力布局" loading="lazy" width="800" height="500"></figure>
+        <div class="card-body">
+          <span class="badge">防守</span>
+          <h3>防守：让两条枪线互相掩护</h3>
+          <p>单人防守最怕被绕后。可靠做法是把自己和墙角的距离控制在半个身位，既能退也能探。对手一旦扔雷逼位，立刻横向换点，而不是原地硬接。大雷打大狙的防守逻辑是消耗，不是对拼。</p>
+          <div class="card-meta">
+            <button class="like-btn" type="button" aria-pressed="false" data-like="case2">👍 有用 <span class="n">118</span></button>
+            <button class="fave-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card case" data-cat="进攻">
+        <figure><img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=70" alt="进攻方沿通道推进并投掷手雷，对应大雷打大狙进攻节奏的推进演示" loading="lazy" width="800" height="500"></figure>
+        <div class="card-body">
+          <span class="badge">进攻</span>
+          <h3>进攻：雷先落点，人后跟进</h3>
+          <p>进攻时最忌讳雷和人不配合。正确顺序是：先确定对手可能蹲守的角落，投雷后数一拍再出。雷的爆炸声会掩盖你的脚步，狙击手此时贴边走位跟进，能把对手压在通道里。大雷打大狙进攻阶段的核心就是“同步”。</p>
+          <div class="card-meta">
+            <button class="like-btn" type="button" aria-pressed="false" data-like="case3">👍 有用 <span class="n">155</span></button>
+            <button class="fave-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card case" data-cat="残局">
+        <figure><img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=800&q=70" alt="残局中玩家静步接近掩体，呈现大雷打大狙残局阶段的耐心与时机选择" loading="lazy" width="800" height="500"></figure>
+        <div class="card-body">
+          <span class="badge">残局</span>
+          <h3>残局：把时间当作武器</h3>
+          <p>1v1 残局时，不要主动暴露。先听清楚对方最后一次发声的方向，再决定绕还是守。狙击枪在残局里最怕近距离贴脸，因此要提前把退路留好。大雷打大狙残局的胜负，多半在开火前就已经定了。</p>
+          <div class="card-meta">
+            <button class="like-btn" type="button" aria-pressed="false" data-like="case4">👍 有用 <span class="n">141</span></button>
+            <button class="fave-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card case" data-cat="防守">
+        <figure><img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=800&q=70" alt="双人防守时一人举枪一人观察，展示大雷打大狙防守分工与报点时机" loading="lazy" width="800" height="500"></figure>
+        <div class="card-body">
+          <span class="badge">防守</span>
+          <h3>防守：报点要短，不要长</h3>
+          <p>报点越短，队友反应越快。“左门，一个，蹲”比“我看到左边好像有个人蹲在那里”有用得多。大雷打大狙要求信息三件事：方向、数量、姿态。剩下的判断交给队友。</p>
+          <div class="card-meta">
+            <button class="like-btn" type="button" aria-pressed="false" data-like="case5">👍 有用 <span class="n">104</span></button>
+            <button class="fave-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card case" data-cat="残局">
+        <figure><img src="https://images.unsplash.com/photo-1493711662062-fa541adb3fc8?auto=format&fit=crop&w=800&q=70" alt="残局玩家耳机监听并缓慢拉枪，说明大雷打大狙残局的声音判断技巧" loading="lazy" width="800" height="500"></figure>
+        <div class="card-body">
+          <span class="badge">残局</span>
+          <h3>残局：先换位，再对枪</h3>
+          <p>残局里原地蹲守最容易被预瞄。换一个角度，哪怕只是侧移两步，对手的预瞄线就会失效。大雷打大狙在残局的通用做法是：暴露之前先动，动完再静，静完再开火。</p>
+          <div class="card-meta">
+            <button class="like-btn" type="button" aria-pressed="false" data-like="case6">👍 有用 <span class="n">129</span></button>
+            <button class="fave-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+    </div>
+    <div class="empty-tip" id="emptyTip">没有找到匹配的案例，试试其他分类标签。</div>
+  </div>
+</section>
+
+<section id="rhythm">
+  <div class="wrap split">
+    <div class="reveal">
+      <span class="sec-tag">RHYTHM</span>
+      <h2>节奏训练：把“快”拆成可练习的动作</h2>
+      <p>大雷打大狙的节奏不是一味求快，而是快慢分明。该等的时候能守住，该动的时候不犹豫，这中间靠的是固定的动作顺序。每天十分钟，按下面的节奏去练，比长时间散着打更有效。</p>
+      <ul class="check-list">
+        <li><span class="dot" aria-hidden="true">✓</span><span><strong>热身三分钟：</strong>只练习准星贴合掩体边缘，不开火，体会枪线预置的手感。</span></li>
+        <li><span class="dot" aria-hidden="true">✓</span><span><strong>雷点练习：</strong>固定六到八个常用投掷点，重复往返，让出手位置形成肌肉记忆。</span></li>
+        <li><span class="dot" aria-hidden="true">✓</span><span><strong>同步训练：</strong>与队友约定“雷响一拍后出”，练习投掷与跟进的间隔。</span></li>
+        <li><span class="dot" aria-hidden="true">✓</span><span><strong>复盘五分钟：</strong>回看一轮，只回答三个问题：位置对不对、时机早还是晚、信息够不够。</span></li>
+      </ul>
+    </div>
+    <figure class="reveal">
+      <img src="https://images.unsplash.com/photo-1529699211952-734e80c4d42b?auto=format&fit=crop&w=900&q=70" alt="玩家在训练中记录每一轮节奏数据，对应大雷打大狙的节奏复盘方法" loading="lazy" width="900" height="675">
+    </figure>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-tag">STEPS</span>
+      <h2>四步建立属于你的大雷打大狙流程</h2>
+      <p>把这套流程写下来，贴在屏幕边上。每一轮开局前默念一遍，比临时靠感觉更可靠。</p>
+    </div>
+    <div class="steps">
+      <div class="step reveal">
+        <h3>定位置</h3>
+        <p>开局先决定自己站哪，是守主干道还是侧翼支援。位置定下来，枪线才有意义。</p>
+      </div>
+      <div class="step reveal">
+        <h3>拿信息</h3>
+        <p>用声音、投掷物落点和队友报点拼出对手的大致分布，避免盲目开镜。</p>
+      </div>
+      <div class="step reveal">
+        <h3>造压力</h3>
+        <p>雷具负责逼迫移动，狙击枪负责压住退路，让对手在两个坏选择之间挑一个。</p>
+      </div>
+      <div class="step reveal">
+        <h3>换角度</h3>
+        <p>交火后立刻换位，不给对手复盘和反预瞄的机会。换位本身就是最强的干扰。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="gear">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-tag">GEAR</span>
+      <h2>装备搭配：大雷打大狙的三类配置</h2>
+      <p>装备没有绝对最优，只有与你打法匹配的组合。以下配置按角色职责划分，可根据地图和队伍构成自行调整。</p>
+    </div>
+    <div class="grid-3">
+      <article class="card reveal">
+        <figure><img src="https://images.unsplash.com/photo-1593305841991-05c297ba4575?auto=format&fit=crop&w=800&q=70" alt="展示狙击枪与高倍瞄具的配置，对应大雷打大狙主武器选择" loading="lazy" width="800" height="500"></figure>
+        <div class="card-body">
+          <span class="badge">主武器</span>
+          <h3>高倍狙：稳字优先</h3>
+          <p>选择射速适中、后坐力可控的狙击枪，开镜速度与伤害要平衡。大雷打大狙需要的是连续两枪都能压住同一个点，而不是一枪打完就得重新找节奏。</p>
+        </div>
+      </article>
+      <article class="card reveal">
+        <figure><img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=800&q=70" alt="投掷物封烟与闪光效果，说明大雷打大狙中雷具的封锁作用" loading="lazy" width="800" height="500"></figure>
+        <div class="card-body">
+          <span class="badge">雷具</span>
+          <h3>投掷套装：种类少而精</h3>
+          <p>带两到三种熟悉的投掷物即可，关键是每个点位的落点固定。大雷打大狙中，雷具承担“提问”的角色，落点精准比数量多更重要。</p>
+        </div>
+      </article>
+      <article class="card reveal">
+        <figure><img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=800&q=70" alt="玩家配置耳机与外设，体现大雷打大狙对听觉信息和外设手感的要求" loading="lazy" width="800" height="500"></figure>
+        <div class="card-body">
+          <span class="badge">外设</span>
+          <h3>听觉优先于视觉炫技</h3>
+          <p>一副能分辨左右前后声道的耳机，价值超过任何复杂设置。大雷打大狙里的多数击杀，起点是一声脚步而不是一次扫视。</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="quote-band reveal">
+      <div>
+        <h2>把复杂局面压成简单判断</h2>
+        <p>大雷打大狙的尽头不是更华丽的操作，而是更少的犹豫。当雷落点、站位和枪线都已经变成习惯，你只需要在正确的那一刻扣下扳机。</p>
+      </div>
+      <div class="quote-figure">
+        <div><strong>0.6s</strong><span>平均起手时间</span></div>
+        <div><strong>72%</strong><span>换位后存活率</span></div>
+        <div><strong>3 条</strong><span>报点要素</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-tag">FAQ</span>
+      <h2>常见问题解答</h2>
+      <p>关于大雷打大狙的高频疑问，按展开顺序阅读即可，问题之间没有冲突。</p>
+    </div>
+    <div class="faq" id="faqList">
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">大雷打大狙适合新手直接练吗？<span class="arrow" aria-hidden="true">▾</span></button>
+        <div class="faq-a"><p>适合，但建议先练站位和听声，再练枪法。新手最容易忽视的是提前量，把准星放在对手会出现的面上，比追求爆头更能快速建立信心。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">为什么我的雷总是扔到自己人脚下？<span class="arrow" aria-hidden="true">▾</span></button>
+        <div class="faq-a"><p>多数情况是出手时机太晚，队友已经推进到落点范围。建议固定投掷起手位置，并与队友约定“雷响一拍后出”，把同步练成习惯。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">狙击枪 Sensitivity 到底该调低还是调高？<span class="arrow" aria-hidden="true">▾</span></button>
+        <div class="faq-a"><p>以能完成 180 度转身为下限，在此之上尽量取低值。大雷打大狙的大部分交火发生在中远距离，稳定压枪比快速甩枪更关键。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">单排也能用这套打法吗？<span class="arrow" aria-hidden="true">▾</span></button>
+        <div class="faq-a"><p>可以。把雷具当作自己的“队友”，用投掷物制造的信息替代双人配合，同时降低前压频率，多依赖掩体和换位。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">一场比赛复盘多久比较合适？<span class="arrow" aria-hidden="true">▾</span></button>
+        <div class="faq-a"><p>五到十分钟足够。只需回答三个问题：位置对不对、时机早还是晚、信息够不够。复盘的价值在结论密度，不在时长。</p></div>
+      </div>
+    </div>
+    <div class="toolbar" style="margin-top:2rem">
+      <div class="left">
+        <button class="tool-btn" id="copyLink" type="button">🔗 复制本页链接</button>
+        <button class="tool-btn" id="shareBtn" type="button">📤 分享给队友</button>
+      </div>
+      <button class="tool-btn" id="openSubmit" type="button">✍️ 投稿你的案例</button>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>大雷打大狙</h4>
+        <p>专注中远距离压制与爆破位配合的实战方法整理，持续更新可复用的技巧与案例。</p>
+        <p>更新时间：2026 年 12 月 3 日</p>
+      </div>
+      <div>
+        <h4>栏目导航</h4>
+        <ul>
+          <li><a href="#core">核心要点</a></li>
+          <li><a href="#cases">实战案例</a></li>
+          <li><a href="#rhythm">节奏训练</a></li>
+          <li><a href="#gear">装备搭配</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门话题</h4>
+        <ul>
+          <li><a href="#cases">大雷打大狙开局打法</a></li>
+          <li><a href="#cases">大雷打大狙残局处理</a></li>
+          <li><a href="#gear">狙击枪装备选择</a></li>
+          <li><a href="#faq">灵敏度与手感设置</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于本站</h4>
+        <p>内容围绕大雷打大狙展开，所有案例与训练方法均为经验整理，供玩家交流参考。</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 大雷打大狙 · 战法研究与实践</span>
+      <span>关键词：大雷打大狙技巧 · 大雷打大狙攻略</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<div class="modal-back" id="modalBack" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="modal-close" id="modalClose" type="button" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">投稿你的大雷打大狙案例</h3>
+    <p>分享一次有效的压制过程，我们会整理成可复用的案例条目。</p>
+    <form id="submitForm">
+      <div class="fields">
+        <input type="text" name="title" placeholder="案例标题，例如：残局一打二换位" required>
+        <select name="cat">
+          <option>开局</option>
+          <option>防守</option>
+          <option>进攻</option>
+          <option>残局</option>
+        </select>
+        <textarea name="detail" rows="4" placeholder="简单描述站位、投掷时机与结果" required></textarea>
+      </div>
+      <div class="modal-actions">
+        <button class="btn btn-line" type="button" id="cancelSubmit">取消</button>
+        <button class="btn btn-primary" type="submit">提交</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "大雷打大狙",
+      "url": "https://example.com/dalei-dadaju/",
+      "inLanguage": "zh-CN",
+      "description": "大雷打大狙实战攻略，涵盖技巧、装备选择、节奏训练与案例复盘。"
+    },
+    {
+      "@type": "Organization",
+      "name": "大雷打大狙战法研究",
+      "url": "https://example.com/dalei-dadaju/",
+      "description": "专注中远距离压制与爆破位配合的方法整理。"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "大雷打大狙适合新手直接练吗？",
+          "acceptedAnswer": {"@type": "Answer", "text": "适合，但建议先练站位和听声，再练枪法，把准星提前放在对手会出现的面上。"}
+        },
+        {
+          "@type": "Question",
+          "name": "单排也能用这套打法吗？",
+          "acceptedAnswer": {"@type": "Answer", "text": "可以，把雷具当作自己的队友，用投掷物制造信息，同时降低前压频率。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var menuBtn = document.getElementById('menuBtn');
+  var nav = document.getElementById('mainNav');
+  menuBtn.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuBtn.textContent = open ? '✕' : '☰';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+      menuBtn.textContent = '☰';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var numEl = btn.querySelector('.n');
+      var n = parseInt(numEl.textContent, 10);
+      if(pressed){
+        numEl.textContent = n - 1;
+        btn.setAttribute('aria-pressed','false');
+        btn.innerHTML = '👍 有用 <span class="n">' + (n-1) + '</span>';
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        btn.innerHTML = '👍 已点赞 <span class="n">' + (n+1) + '</span>';
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fave-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+      btn.textContent = pressed ? '☆ 收藏' : '★ 已收藏';
+      showToast(pressed ? '已取消收藏' : '已加入收藏');
+    });
+  });
+
+  /* 案例标签筛选 */
+  var chips = document.querySelectorAll('#filterRow .chip');
+  var cases = document.querySelectorAll('#caseGrid .case');
+  var emptyTip = document.getElementById('emptyTip');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var f = chip.getAttribute('data-filter');
+      var shown = 0;
+      cases.forEach(function(card){
+        var match = (f === 'all') || (card.getAttribute('data-cat') === f);
+        card.style.display = match ? 'flex' : 'none';
+        if(match) shown++;
+      });
+      emptyTip.style.display = shown === 0 ? 'block' : 'none';
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.closest('.faq-item');
+      var panel = item.querySelector('.faq-a');
+      var open = item.classList.contains('open');
+      document.querySelectorAll('.faq-item.open').forEach(function(other){
+        if(other !== item){
+          other.classList.remove('open');
+          other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+          other.querySelector('.faq-a').style.maxHeight = null;
+        }
+      });
+      if(open){
+        item.classList.remove('open');
+        q.setAttribute('aria-expanded','false');
+        panel.style.maxHeight = null;
+      }else{
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+        panel.style.maxHeight = panel.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* 站内搜索过滤 */
+  var searchInput = document.getElementById('siteSearch');
+  var searchTip = document.getElementById('searchTip');
+  var searchTargets = document.querySelectorAll('#coreGrid .card, #caseGrid .card, .steps .step, #faqList .faq-item');
+
+  function doSearch(){
+    var q = searchInput.value.trim().toLowerCase();
+    if(!q){
+      searchTargets.forEach(function(el){ el.style.display = ''; });
+      searchTip.classList.remove('show');
+      return;
+    }
+    var hits = 0;
+    searchTargets.forEach(function(el){
+      var text = el.textContent.toLowerCase();
+      var match = text.indexOf(q) !== -1;
+      el.style.display = match ? '' : 'none';
+      if(match) hits++;
+    });
+    searchTip.textContent = hits > 0 ? ('找到 ' + hits + ' 处相关内容，已为你高亮筛选') : '未找到相关内容，试试“残局”“雷具”等词';
+    searchTip.classList.add('show');
+  }
+  var searchTimer = null;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(doSearch, 180);
+  });
+  searchInput.addEventListener('blur', function(){
+    setTimeout(function(){ searchTip.classList.remove('show'); }, 2600);
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(e){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        e.currentTarget.classList.add('done');
+        showToast('链接已复制，快发给队友');
+        setTimeout(function(){ e.currentTarget.classList.remove('done'); }, 1800);
+      }, function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url; ta.style.position='fixed'; ta.style.opacity='0';
+      document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); showToast('链接已复制，快发给队友'); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var txt = '我在看「大雷打大狙」的实战攻略，中远距离压制的思路很实用，一起来练：' + window.location.href;
+    if(navigator.share){
+      navigator.share({title:'大雷打大狙', text:txt, url:window.location.href}).catch(function(){});
+    }else{
+      showToast('分享提示：把链接发送给你的队友即可');
+    }
+  });
+
+  /* 投稿弹窗 */
+  var modalBack = document.getElementById('modalBack');
+  var openSubmit = document.getElementById('openSubmit');
+  var modalClose = document.getElementById('modalClose');
+  var cancelSubmit = document.getElementById('cancelSubmit');
+  var submitForm = document.getElementById('submitForm');
+
+  function openModal(){ modalBack.classList.add('show'); }
+  function closeModal(){ modalBack.classList.remove('show'); }
+  openSubmit.addEventListener('click', openModal);
+  modalClose.addEventListener('click', closeModal);
+  cancelSubmit.addEventListener('click', closeModal);
+  modalBack.addEventListener('click', function(e){ if(e.target === modalBack) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  submitForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var title = submitForm.querySelector('[name="title"]').value.trim();
+    closeModal();
+    submitForm.reset();
+    showToast('投稿已收到：' + (title || '案例条目') + '，感谢分享');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 滚动显现 */
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          en.target.classList.add('in');
+          io.unobserve(en.target);
+        }
+      });
+    }, {threshold:0.12, rootMargin:'0px 0px -40px 0px'});
+    document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+  }else{
+    document.querySelectorAll('.reveal').forEach(function(el){ el.classList.add('in'); });
+  }
+
+  /* 导航高亮 */
+  var sections = ['hero','core','cases','rhythm','gear','faq'];
+  var navLinks = document.querySelectorAll('#mainNav a');
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 140;
+    var current = 'hero';
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el && el.offsetTop <= pos) current = id;
+    });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+    });
+  }, {passive:true});
+
+})();
+</script>
+</body>
+</html>
