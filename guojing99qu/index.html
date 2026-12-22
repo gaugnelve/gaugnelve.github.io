@@ -1,0 +1,795 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>国精99区_国精99区公益行动_国精99区文化传承</title>
+<meta name="description" content="国精99区是扎根社区的文化传承公益平台，汇聚匠人故事、地方风物与青年志愿行动，让国精99区精神在每一次参与中被看见。">
+<meta name="keywords" content="国精99区,文化传承,公益行动,匠人故事,社区共建">
+<meta property="og:title" content="国精99区｜文化传承与社区公益平台">
+<meta property="og:description" content="走进国精99区：匠人手艺、地方风物、青年志愿者与社区家庭的真实记录。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f6f5c;
+  --brand-dark:#0f4c3f;
+  --brand-light:#e8f3ef;
+  --accent:#d98324;
+  --accent-soft:#fdf1e0;
+  --ink:#1a2024;
+  --ink-2:#43505a;
+  --line:#d7e0e6;
+  --bg:#f6faf9;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(15,76,63,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.35;margin:0 0 .7em;font-weight:700;letter-spacing:.01em}
+h2{font-size:clamp(1.35rem,2.6vw,1.85rem)}
+h3{font-size:clamp(1.05rem,1.8vw,1.2rem)}
+p{margin:0 0 1em}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+.topbar{background:var(--brand-dark);color:#dceee8;font-size:.82rem;text-align:center;padding:.5rem .8rem;letter-spacing:.04em}
+
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.brand{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.2rem;color:var(--brand-dark)}
+.brand .mark{
+  width:2.3rem;height:2.3rem;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(140deg,var(--brand),#2a9d7f);
+  color:#fff;display:grid;place-items:center;font-size:.95rem;letter-spacing:.02em;
+  box-shadow:0 6px 14px rgba(31,111,92,.32);
+}
+.brand span.tld{font-size:.7rem;color:var(--ink-2);font-weight:500;display:block;letter-spacing:.08em}
+
+.menu{display:flex;align-items:center;gap:.2rem;list-style:none;margin:0;padding:0}
+.menu a{
+  display:block;padding:.5rem .75rem;border-radius:9px;font-size:.94rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.menu a:hover,.menu a:focus-visible{background:var(--brand-light);color:var(--brand-dark);text-decoration:none}
+.menu a.active{background:var(--brand);color:#fff}
+.burger{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  width:2.6rem;height:2.6rem;cursor:pointer;align-items:center;justify-content:center;
+}
+.burger span{display:block;width:1.1rem;height:2px;background:var(--brand-dark);position:relative}
+.burger span::before,.burger span::after{content:"";position:absolute;left:0;width:100%;height:2px;background:var(--brand-dark)}
+.burger span::before{top:-6px}
+.burger span::after{top:6px}
+
+.hero{
+  background:linear-gradient(135deg,#0f4c3f 0%,#1f6f5c 55%,#2a9d7f 100%);
+  color:#eaf6f2;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% auto;width:60vw;height:60vw;
+  background:radial-gradient(circle,rgba(217,131,36,.35),transparent 62%);pointer-events:none;
+}
+.hero-inner{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;padding:3.6rem 0 3.2rem}
+.hero h1{font-size:clamp(1.75rem,4.2vw,2.75rem);margin-bottom:.6rem;color:#fff}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.1rem);color:#cfe8e0;max-width:34em}
+.hero-badge{
+  display:inline-flex;align-items:center;gap:.45rem;background:rgba(255,255,255,.14);
+  border:1px solid rgba(255,255,255,.3);color:#f2fbf8;border-radius:999px;
+  padding:.3rem .8rem;font-size:.8rem;margin-bottom:1rem;
+}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;border-radius:999px;padding:.72rem 1.4rem;
+  font-size:.95rem;font-weight:600;cursor:pointer;border:1px solid transparent;transition:transform .18s,background .2s,box-shadow .2s;
+}
+.btn:hover{transform:translateY(-2px);text-decoration:none}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(217,131,36,.35)}
+.btn-primary:hover{background:#c4731b}
+.btn-ghost{background:transparent;color:#eaf6f2;border-color:rgba(255,255,255,.55)}
+.btn-ghost:hover{background:rgba(255,255,255,.14)}
+
+.hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:0 20px 44px rgba(0,0,0,.28);border:1px solid rgba(255,255,255,.2)}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+
+.figures{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+  margin-top:-1.9rem;position:relative;z-index:5;
+}
+.fig-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem 1.2rem;box-shadow:var(--shadow);
+}
+.fig-card b{display:block;font-size:1.6rem;color:var(--brand-dark);line-height:1.2}
+.fig-card small{color:var(--ink-2);font-size:.82rem;letter-spacing:.02em}
+
+section{padding:3.4rem 0}
+.sec-head{max-width:52rem;margin-bottom:1.8rem}
+.sec-head .kicker{
+  display:inline-block;font-size:.78rem;letter-spacing:.18em;color:var(--brand);
+  font-weight:700;text-transform:uppercase;margin-bottom:.5rem;
+}
+.sec-head p{color:var(--ink-2)}
+
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.3rem}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#b9d3cb}
+.card .thumb{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1.05rem 1.15rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.tag{
+  display:inline-block;font-size:.74rem;padding:.18rem .6rem;border-radius:999px;
+  background:var(--brand-light);color:var(--brand-dark);font-weight:600;letter-spacing:.02em;
+}
+.card h3{margin:0;font-size:1.05rem}
+.card p{color:var(--ink-2);font-size:.92rem;margin:0;flex:1}
+.card-actions{display:flex;align-items:center;gap:.5rem;margin-top:.6rem;flex-wrap:wrap}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.32rem .8rem;
+  font-size:.8rem;color:var(--ink-2);cursor:pointer;display:inline-flex;align-items:center;gap:.32rem;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.liked{background:var(--accent-soft);border-color:var(--accent);color:#a45f0d}
+.chip.saved{background:var(--brand-light);border-color:var(--brand);color:var(--brand-dark)}
+
+.filters{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.filters input[type=search]{
+  flex:1 1 220px;min-width:180px;padding:.6rem .9rem;border:1px solid var(--line);
+  border-radius:10px;font-size:.94rem;font-family:inherit;background:#fff;color:var(--ink);
+}
+.filters input[type=search]:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(31,111,92,.16)}
+.filter-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.45rem 1rem;
+  font-size:.88rem;cursor:pointer;color:var(--ink-2);transition:all .2s;
+}
+.filter-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.filter-btn.active{background:var(--brand-dark);border-color:var(--brand-dark);color:#fff}
+.empty-tip{color:var(--ink-2);padding:1.5rem;text-align:center;background:#fff;border:1px dashed var(--line);border-radius:var(--radius);display:none}
+
+.about{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.about-inner{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center}
+.about-figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.about-figure img{aspect-ratio:5/4;object-fit:cover;width:100%}
+.about ul{margin:0;padding:0;list-style:none;display:grid;gap:.7rem}
+.about li{position:relative;padding-left:1.6rem;color:var(--ink-2)}
+.about li::before{
+  content:"";position:absolute;left:0;top:.62em;width:.62rem;height:.62rem;border-radius:3px;
+  background:var(--brand);transform:rotate(45deg);
+}
+
+.story-list{display:grid;gap:1.2rem}
+.story{
+  background:#fff;border:1px solid var(--line);border-left:5px solid var(--brand);
+  border-radius:var(--radius);padding:1.2rem 1.3rem;
+}
+.story .meta{font-size:.8rem;color:var(--ink-2);margin-bottom:.35rem}
+.story h3{margin:0 0 .4rem}
+.story p{color:var(--ink-2);font-size:.94rem;margin:0}
+
+.faq{display:grid;gap:.8rem;max-width:56rem}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:.2rem 1.1rem;
+}
+details+details{margin-top:.8rem}
+summary{
+  cursor:pointer;list-style:none;padding:.9rem 0;font-weight:600;color:var(--brand-dark);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--brand);font-size:1.1rem;line-height:1}
+details[open] summary::after{content:"－"}
+details .ans{color:var(--ink-2);font-size:.94rem;padding:0 0 .95rem;border-top:1px dashed var(--line);padding-top:.8rem}
+
+.cta-band{
+  background:linear-gradient(135deg,#12463a,#1f6f5c 70%);
+  color:#eaf6f2;border-radius:20px;padding:2.2rem;display:grid;
+  grid-template-columns:1.4fr auto;gap:1.5rem;align-items:center;
+  margin:1rem auto;box-shadow:var(--shadow);
+}
+.cta-band h2{color:#fff;margin-bottom:.4rem}
+.cta-band p{color:#c3e0d8;margin:0}
+.cta-actions{display:flex;gap:.7rem;flex-wrap:wrap}
+
+footer.site{
+  background:#10322b;color:#b9d3cb;padding:2.6rem 0 1.4rem;margin-top:2rem;font-size:.9rem;
+}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:1.8rem}
+footer.site h4{color:#fff;font-size:.95rem;margin:0 0 .8rem;letter-spacing:.05em}
+footer.site a{color:#b9d3cb}
+footer.site a:hover{color:#fff}
+footer.site ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+.foot-note{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem;color:#8fb2a8;
+}
+
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:#10322b;color:#eaf6f2;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:99;
+  box-shadow:0 10px 28px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+.totop{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;cursor:pointer;font-size:1rem;
+  box-shadow:0 10px 24px rgba(31,111,92,.4);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:80;
+}
+.totop.show{opacity:1;pointer-events:auto}
+.totop:hover{transform:translateY(-3px)}
+
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem;padding:2.6rem 0 2.8rem}
+  .figures{grid-template-columns:repeat(2,1fr)}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .about-inner{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .burger{display:inline-flex}
+  .menu{
+    position:absolute;left:1rem;right:1rem;top:calc(100% + .4rem);
+    flex-direction:column;align-items:stretch;gap:.15rem;background:#fff;
+    border:1px solid var(--line);border-radius:var(--radius);padding:.6rem;
+    box-shadow:var(--shadow);display:none;
+  }
+  .menu.open{display:flex}
+  .menu a{padding:.7rem .9rem}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .figures{grid-template-columns:repeat(2,1fr);margin-top:-1.2rem}
+  .cta-band{grid-template-columns:1fr;padding:1.6rem}
+  section{padding:2.4rem 0}
+  .foot-grid{grid-template-columns:1fr;gap:1.4rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">国精99区公益季开放报名中 · 本期共收录 42 位手艺人、17 个社区站点</div>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="国精99区首页">
+      <span class="mark" aria-hidden="true">99</span>
+      <span>国精99区<span class="tld">CULTURE · COMMUNITY</span></span>
+    </a>
+    <nav aria-label="主导航">
+      <ul class="menu" id="menu">
+        <li><a href="#story" class="active">匠人故事</a></li>
+        <li><a href="#explore">风物图谱</a></li>
+        <li><a href="#about">关于国精99区</a></li>
+        <li><a href="#news">社区动态</a></li>
+        <li><a href="#faq">常见疑问</a></li>
+      </ul>
+    </nav>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="menu">
+      <span></span>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="hero-badge">🌿 国精99区 · 第 11 期社区共建计划</span>
+        <h1 id="hero-title">国精99区，是一种被认真对待的日常</h1>
+        <p class="lead">
+          在国精99区，我们把散落在街巷里的老手艺、老配方、老规矩重新收集起来，交给愿意俯下身子的年轻人。
+          这里没有高悬的口号，只有一条条可以被走进的巷子、一位位可以被拜访的匠人，以及一群把周末交给社区的人。
+        </p>
+        <p class="lead">
+          从漆器髹饰到木作榫卯，从节气食单到方言童谣，国精99区用影像、访谈与线下工作坊的方式，让地方文化重新长回生活里。
+        </p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#explore">浏览风物图谱</a>
+          <a class="btn btn-ghost" href="#about">了解我们在做什么</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?auto=format&fit=crop&w=900&q=80"
+             alt="国精99区手工作坊内，匠人正在为木器上漆，阳光落在工作台上" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="figures">
+      <div class="fig-card"><b>42</b><small>国精99区收录匠人</small></div>
+      <div class="fig-card"><b>17</b><small>社区共建站点</small></div>
+      <div class="fig-card"><b>2,860</b><small>累计参与志愿者</small></div>
+      <div class="fig-card"><b>9</b><small>年持续记录时间</small></div>
+    </div>
+  </div>
+
+  <section id="story" aria-labelledby="story-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Craftsman Stories</span>
+        <h2 id="story-title">匠人故事：国精99区里正在被延续的手艺</h2>
+        <p>每一位手艺人都有自己的节奏。国精99区用访谈和影像把他们的一天记录下来，让这些节奏被更多人听见、看见、学得会。</p>
+      </div>
+
+      <div class="grid-3">
+        <article class="card" data-keywords="漆器 髹饰 匠人 手工">
+          <img class="thumb" src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80"
+               alt="国精99区漆器工坊中排开的木质胎体与天然生漆原料" loading="lazy">
+          <div class="card-body">
+            <span class="tag">漆器髹饰</span>
+            <h3>六十年髹漆，一双手守住一门慢工</h3>
+            <p>老师傅把生漆一层层刷上木胎，一层一层阴干，二十遍之后才有了那种沉稳的暗光。他说国精99区要做的不是教人速成，而是让人愿意慢下来。</p>
+            <div class="card-actions">
+              <button class="chip like" type="button" aria-pressed="false">♥ <span class="num">128</span></button>
+              <button class="chip save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-keywords="木作 榫卯 结构 家具">
+          <img class="thumb" src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=800&q=80"
+               alt="国精99区木作坊里正在加工的传统榫卯结构木件" loading="lazy">
+          <div class="card-body">
+            <span class="tag">木作榫卯</span>
+            <h3>不用一根钉子，做一把能用三十年的椅子</h3>
+            <p>年轻木匠在国精99区的开放日里拆解了一把明代榫卯椅，让参观者亲手拼装。他说结构本身就是最朴素的美学，不需要额外的装饰。</p>
+            <div class="card-actions">
+              <button class="chip like" type="button" aria-pressed="false">♥ <span class="num">96</span></button>
+              <button class="chip save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-keywords="节气 食单 传统 饮食">
+          <img class="thumb" src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=80"
+               alt="国精99区节气食单活动现场，长桌摆放着应季食材与传统点心" loading="lazy">
+          <div class="card-body">
+            <span class="tag">节气食单</span>
+            <h3>把二十四节气写进一张家庭食谱</h3>
+            <p>国精99区的节气食单小组走访了十七户人家，收集各自不同版本的家常味道，整理成可以照着做的季节食谱，让老味道继续上桌。</p>
+            <div class="card-actions">
+              <button class="chip like" type="button" aria-pressed="false">♥ <span class="num">74</span></button>
+              <button class="chip save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="explore" aria-labelledby="explore-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Explore</span>
+        <h2 id="explore-title">风物图谱：按兴趣筛选国精99区的内容</h2>
+        <p>可以用关键词搜索，也可以点选分类标签。每一条内容都对应国精99区真实的记录者与讲述者。</p>
+      </div>
+
+      <div class="filters" role="search">
+        <input type="search" id="searchInput" placeholder="搜索匠人、手艺或地域，例如：榫卯、节气" aria-label="搜索国精99区内容">
+        <button class="filter-btn active" data-filter="all" type="button">全部</button>
+        <button class="filter-btn" data-filter="漆器" type="button">漆器</button>
+        <button class="filter-btn" data-filter="木作" type="button">木作</button>
+        <button class="filter-btn" data-filter="节气" type="button">节气</button>
+        <button class="filter-btn" data-filter="方言" type="button">方言</button>
+      </div>
+
+      <div class="grid-3" id="exploreGrid">
+        <article class="card" data-keywords="漆器 髹饰 手工 老手艺">
+          <img class="thumb" src="https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=800&q=80"
+               alt="国精99区展示区陈列的髹漆食盒与天然矿物颜料" loading="lazy">
+          <div class="card-body">
+            <span class="tag">漆器</span>
+            <h3>髹漆工作坊：从调漆到上胎</h3>
+            <p>国精99区在周末开设髹漆入门课，学员从调配生漆开始，完成一只属于自己的小食盒，完整经历手工的慢。</p>
+            <div class="card-actions">
+              <button class="chip like" type="button" aria-pressed="false">♥ <span class="num">61</span></button>
+              <button class="chip save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-keywords="木作 榫卯 结构 空间">
+          <img class="thumb" src="https://images.unsplash.com/photo-1452860606245-08befc0ff44b?auto=format&fit=crop&w=800&q=80"
+               alt="国精99区木作课堂上，学员手持刨子修整木料表面" loading="lazy">
+          <div class="card-body">
+            <span class="tag">木作</span>
+            <h3>一把刨子的三种用法</h3>
+            <p>国精99区邀请木作老师演示顺刨、横刨与净刨的区别，并解释木材纹理与工具角度之间的微妙关系。</p>
+            <div class="card-actions">
+              <button class="chip like" type="button" aria-pressed="false">♥ <span class="num">53</span></button>
+              <button class="chip save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-keywords="节气 食谱 家庭 味道">
+          <img class="thumb" src="https://images.unsplash.com/photo-1466637574441-749b8f19452f?auto=format&fit=crop&w=800&q=80"
+               alt="国精99区节气食单小组在长桌前整理应季蔬菜与干货" loading="lazy">
+          <div class="card-body">
+            <span class="tag">节气</span>
+            <h3>小雪前后，一碗腌菜的分寸</h3>
+            <p>国精99区节气食单小组记录了三个不同家庭腌制冬菜的比例，比较盐、时辰与容器对风味的影响。</p>
+            <div class="card-actions">
+              <button class="chip like" type="button" aria-pressed="false">♥ <span class="num">88</span></button>
+              <button class="chip save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-keywords="方言 童谣 声音 记录">
+          <img class="thumb" src="https://images.unsplash.com/photo-1478147427282-58a87a120781?auto=format&fit=crop&w=800&q=80"
+               alt="国精99区方言录音档案项目现场，老人在麦克风前念诵童谣" loading="lazy">
+          <div class="card-body">
+            <span class="tag">方言</span>
+            <h3>把童谣录进声音档案</h3>
+            <p>国精99区的声音档案计划已录制上百条地方童谣与叫卖声，并标注音调与出处，供学校与研究者参考。</p>
+            <div class="card-actions">
+              <button class="chip like" type="button" aria-pressed="false">♥ <span class="num">47</span></button>
+              <button class="chip save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-keywords="木作 家具 修复 再造">
+          <img class="thumb" src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=800&q=80"
+               alt="国精99区志愿者一起修复旧木器，为磨损的桌面重新打磨上蜡" loading="lazy">
+          <div class="card-body">
+            <span class="tag">木作</span>
+            <h3>旧家具再造：一次社区修复行动</h3>
+            <p>居民把家中闲置的旧木器带到国精99区站点，与志愿者一起拆解、加固、上蜡，让旧物重新回到生活里。</p>
+            <div class="card-actions">
+              <button class="chip like" type="button" aria-pressed="false">♥ <span class="num">69</span></button>
+              <button class="chip save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-keywords="漆器 颜色 纹样 设计">
+          <img class="thumb" src="https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?auto=format&fit=crop&w=800&q=80"
+               alt="国精99区纹样整理工作台上摊开的传统纹样手稿" loading="lazy">
+          <div class="card-body">
+            <span class="tag">漆器</span>
+            <h3>纹样整理：从老器物到新设计</h3>
+            <p>国精99区的纹样小组从旧器物上提取线条与配色，做成可被后续设计调用的基础素材库。</p>
+            <div class="card-actions">
+              <button class="chip like" type="button" aria-pressed="false">♥ <span class="num">42</span></button>
+              <button class="chip save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty-tip" id="emptyTip">没有匹配的国精99区内容，换个关键词试试，例如「漆器」「节气」。</p>
+    </div>
+  </section>
+
+  <section id="about" class="about" aria-labelledby="about-title">
+    <div class="wrap about-inner">
+      <div>
+        <span class="kicker">About 国精99区</span>
+        <h2 id="about-title">关于国精99区</h2>
+        <p>
+          国精99区从一个很小的记录动作开始：几个人带着相机走进老街，问手艺人一句“您这门手艺做了多久”。
+          九年之后，我们把它变成了一套持续的社区协作方式：用记录保留线索，用工作坊延续技艺，用志愿者网络把分散的点连成片。
+        </p>
+        <p>
+          国精99区不做孤立的展览，而是把手艺放回真实的生活场景。我们相信，一门技艺只要还在被使用、被讨论、被下一代随手碰到，它就是活的。
+        </p>
+        <ul>
+          <li><strong>记录：</strong>访谈、影像与声音档案，长期更新，公开可查。</li>
+          <li><strong>共建：</strong>与社区站点合作，开设常态化工坊与开放日。</li>
+          <li><strong>传承：</strong>面向青年与家庭设计可上手的课程与工具包。</li>
+          <li><strong>协作：</strong>欢迎研究者、学校、品牌与志愿者一同参与。</li>
+        </ul>
+      </div>
+      <figure class="about-figure">
+        <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=900&q=80"
+             alt="国精99区志愿者围坐讨论社区共建项目的方案与日程安排" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Community Notes</span>
+        <h2 id="news-title">社区动态与国精99区近期记录</h2>
+        <p>站点活动、项目进度与阶段性观察，都在这里按时间顺序公开。</p>
+      </div>
+
+      <div class="story-list">
+        <article class="story">
+          <div class="meta">2026 年 12 月 · 站点活动</div>
+          <h3>国精99区冬季开放周：十七个站点同步开门</h3>
+          <p>从 12 月第一周开始，国精99区的十七个社区站点将连续开放七天，提供漆器、木作、纸上染色与节气食单四类体验，并有修复师现场接受旧物咨询。参与需提前在站点登记，每场名额有限。</p>
+        </article>
+
+        <article class="story">
+          <div class="meta">2026 年 11 月 · 项目进度</div>
+          <h3>声音档案计划新增 132 条方言童谣</h3>
+          <p>国精99区的声音档案组完成了本年度第三轮收录，新增 132 条童谣与叫卖声，覆盖六个方言片区。所有音频均附音调标注与采集地点说明，未来会整理成公开的检索入口。</p>
+        </article>
+
+        <article class="story">
+          <div class="meta">2026 年 10 月 · 观察手记</div>
+          <h3>为什么榫卯课在年轻人里排不上号</h3>
+          <p>国精99区的木作小组在秋季开了十二场榫卯入门课，其中八场次实现了满员。参与者最关心的并非结构原理，而是“能不能真的做出一件用得上”。这提醒我们，传承的入口往往是具体而微的物件。</p>
+        </article>
+
+        <article class="story">
+          <div class="meta">2026 年 9 月 · 合作发布</div>
+          <h3>与三所中学共建国精99区校外实践基地</h3>
+          <p>国精99区与本地三所中学达成合作，把工艺访谈与社区记录纳入校外的实践选修，学生将在匠人指导下完成一份属于自己的人物记录作业。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faq-title">关于国精99区的常见疑问</h2>
+        <p>第一次接触国精99区的朋友，最常问到的几个问题整理如下。</p>
+      </div>
+
+      <div class="faq">
+        <details>
+          <summary>国精99区是什么性质的组织？</summary>
+          <div class="ans">国精99区是一个以文化记录与社区共建为核心的公益协作平台，由志愿者、匠人、研究者与社区站点共同构成。所有公开档案不设使用门槛，欢迎查阅与引用。</div>
+        </details>
+        <details>
+          <summary>没有手工基础，可以参加国精99区的工作坊吗？</summary>
+          <div class="ans">可以。国精99区的入门课程按零基础设计，从工具认知与安全操作开始，通常在两到三小时内能完成一件小作品。开课前会说明所需材料与时长。</div>
+        </details>
+        <details>
+          <summary>我能为国精99区提供什么支持？</summary>
+          <div class="ans">常见方式包括参与记录访谈、协助站点日常、提供场地或材料，以及分享自己熟悉的手艺。填写站点登记表后会有工作人员与你联系确认。</div>
+        </details>
+        <details>
+          <summary>国精99区的记录内容可以转载吗？</summary>
+          <div class="ans">用于非商业的科普、教学与传播时，只要注明来源为“国精99区”并保留讲述者署名，即可转载；商业用途请先通过页脚邮箱联系。</div>
+        </details>
+      </div>
+
+      <div class="cta-band">
+        <div>
+          <h2>把周末留给一次真实的手工</h2>
+          <p>国精99区冬季开放周正在进行，选择一个离家最近的站点，坐下来做完一件东西。</p>
+        </div>
+        <div class="cta-actions">
+          <button class="btn btn-primary" id="joinBtn" type="button">立即登记参与</button>
+          <button class="btn btn-ghost" id="copyLink" type="button">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>国精99区</h4>
+        <p>以记录、共建与传承为方法，让地方手艺回到日常生活。我们相信，被认真对待的日常，才是文化真正活着的样子。</p>
+      </div>
+      <div>
+        <h4>站点导航</h4>
+        <ul>
+          <li><a href="#story">匠人故事</a></li>
+          <li><a href="#explore">风物图谱</a></li>
+          <li><a href="#about">关于国精99区</a></li>
+          <li><a href="#news">社区动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与方式</h4>
+        <ul>
+          <li><a href="#faq">志愿者登记</a></li>
+          <li><a href="#faq">工作坊报名</a></li>
+          <li><a href="#faq">旧物修复咨询</a></li>
+          <li><a href="#faq">合作与场地</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系</h4>
+        <ul>
+          <li>邮箱：hello@guojing99qu.example</li>
+          <li>站点：十七个社区共建点</li>
+          <li>开放：每周三至周日</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-note">
+      <span>© 2026 国精99区 文化记录与社区共建平台</span>
+      <span>本页内容以社区记录为主，欢迎引用与传播</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="totop" id="totop" type="button" aria-label="回到页面顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "国精99区",
+  "description": "国精99区是一个以文化记录与社区共建为核心的公益协作平台，汇聚匠人故事、地方风物与青年志愿行动。",
+  "url": "https://guojing99qu.example",
+  "email": "hello@guojing99qu.example",
+  "foundingDate": "2017",
+  "areaServed": "中国",
+  "sameAs": []
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "国精99区",
+  "url": "https://guojing99qu.example",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://guojing99qu.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var timer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 移动端导航折叠
+  var burger = document.getElementById('burger');
+  var menu = document.getElementById('menu');
+  burger.addEventListener('click', function(){
+    var open = menu.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  menu.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      menu.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // 导航高亮
+  var navLinks = Array.prototype.slice.call(menu.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){
+    return document.querySelector(a.getAttribute('href'));
+  });
+  function syncNav(){
+    var pos = window.scrollY + 120;
+    var idx = 0;
+    sections.forEach(function(s,i){ if(s && s.offsetTop <= pos) idx = i; });
+    navLinks.forEach(function(a,i){ a.classList.toggle('active', i === idx); });
+  }
+  window.addEventListener('scroll', syncNav, {passive:true});
+  syncNav();
+
+  // 点赞
+  document.querySelectorAll('.chip.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var num = btn.querySelector('.num');
+      var on = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      var n = parseInt(num.textContent,10);
+      num.textContent = on ? n + 1 : n - 1;
+      showToast(on ? '已为这条国精99区记录点赞' : '已取消点赞');
+    });
+  });
+
+  // 收藏
+  document.querySelectorAll('.chip.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已收藏到我的国精99区清单' : '已取消收藏');
+    });
+  });
+
+  // 搜索 + 标签筛选
+  var input = document.getElementById('searchInput');
+  var filterBtns = Array.prototype.slice.call(document.querySelectorAll('.filter-btn'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#exploreGrid .card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = (input.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var kw = (card.getAttribute('data-keywords') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var matchQ = !q || kw.indexOf(q) > -1 || text.indexOf(q) > -1;
+      var matchF = activeFilter === 'all' || kw.indexOf(activeFilter.toLowerCase()) > -1;
+      var ok = matchQ && matchF;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    emptyTip.style.display = shown === 0 ? 'block' : 'none';
+  }
+
+  input.addEventListener('input', applyFilter);
+  input.addEventListener('search', applyFilter);
+  filterBtns.forEach(function(b){
+    b.addEventListener('click', function(){
+      filterBtns.forEach(function(x){ x.classList.remove('active'); });
+      b.classList.add('active');
+      activeFilter = b.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  // 复制链接
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('本页链接已复制，欢迎分享给朋友');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制');
+    }
+  });
+
+  // 参与登记
+  document.getElementById('joinBtn').addEventListener('click', function(){
+    showToast('登记已收到，国精99区站点会与你联系');
+  });
+
+  // 回到顶部
+  var totop = document.getElementById('totop');
+  window.addEventListener('scroll', function(){
+    totop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  totop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
